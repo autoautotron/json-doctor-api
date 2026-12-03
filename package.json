@@ -1,0 +1,10 @@
+{
+  "name": "json-doctor-api",
+  "version": "1.0.0",
+  "description": "x402-paywalled JSON repair & validation API. POST broken JSON, get fixed JSON. Pay-per-call in USDC.",
+  "type": "commonjs",
+  "main": "src/server.js",
+  "scripts": { "start": "node src/server.js", "test": "node test/server.test.js" },
+  "keywords": ["x402","json","api","usdc","repair","validation"],
+  "license": "MIT"
+}
